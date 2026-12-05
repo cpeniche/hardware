@@ -67,6 +67,7 @@ tools/gen_footprint.py   card-edge footprint from spec dimensions
 tools/gen_schematic.py   design.py -> .kicad_sch
 tools/gen_pcb.py         netlist -> placed board, outline, planes, RF route
 tools/build.sh           regenerate everything + ERC + DRC (reports in build/)
+docs/design-chat.md      the Claude Code conversation that produced this design
 ```
 
 **Warning:** `tools/build.sh` overwrites the .kicad_sch and .kicad_pcb. When you start
