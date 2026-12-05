@@ -1,0 +1,11 @@
+(version 1)
+
+# Gold fingers run to within 0.15 mm of the insertion edge by design.
+(rule "card_edge_fingers"
+  (condition "A.Type == 'Pad' && A.memberOfFootprint('J1')")
+  (constraint edge_clearance (min 0mm)))
+
+# RF feed: keep pours back from the 50 ohm line (CPWG gap).
+(rule "rf_gap"
+  (condition "A.NetClass == 'RF_50R' && B.Type == 'Zone'")
+  (constraint clearance (min 0.2mm)))
