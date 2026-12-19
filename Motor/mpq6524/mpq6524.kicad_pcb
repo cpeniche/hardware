@@ -926,14 +926,14 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+	(footprint "Resistor_SMD:R_0805_2012Metric"
 		(layer "F.Cu")
 		(uuid "2c646f5f-a88d-4289-b940-5c8d5fb2c23e")
 		(at 161.8 70.2 90)
-		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
-		(tags "resistor handsolder")
+		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
+		(tags "resistor")
 		(property "Reference" "R2"
-			(at 0.08 1.42 90)
+			(at 0.33 1.44 90)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "de50a780-3c13-41a4-abc9-d1e04fd42871")
@@ -944,7 +944,7 @@
 				)
 			)
 		)
-		(property "Value" "5.87K"
+		(property "Value" "5.76k"
 			(at 0 1.65 90)
 			(layer "F.Fab")
 			(uuid "ef72f65b-1b89-4c7f-a877-fc6be2b98253")
@@ -963,11 +963,10 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-					(thickness 0.15)
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "5.76kΩ ±1% 125mW 0805 Thick Film Resistor"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -975,11 +974,139 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 90)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "3651ca3e-4adc-42ec-9169-1ab9ac02da00")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property "InvenTree" "179"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "84987a7d-3170-4569-8c56-8faf64d46a91")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN_1" "0805W8F5761T5E"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "63e31c57-30a7-4c16-940a-6a96f68f0416")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer_1" "UNI-ROYAL"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ce94857d-2456-418f-bc28-501ebfea6005")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Package" "0805"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4787b275-1e62-4aea-a461-ebb61a645276")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.tail317ee5.ts.net/web/part/179/"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e3bf06b3-7365-4839-b70d-2d88cddcbbeb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "SPN_1_1" "C16108"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "161e0598-f5a1-4005-8ace-70e83822729a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Supplier_1_1" "LCSC"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a823b279-f7ec-4f98-8f1b-68325256fb4d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Tolerance" "±1%"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ccfad2c9-0df4-45d2-97da-cc0ecc383846")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Voltage Rating" "150 V"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d8952b66-1d7f-4e57-ba72-27c065258ad7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Resistor_SMD:R_0805_2012Metric")
 		(path "/ee32ae24-ca8b-4075-8c2a-4e89608220e0")
 		(sheetname "/")
 		(sheetfile "mpq6524.kicad_sch")
@@ -1011,118 +1138,59 @@
 			(layer "F.SilkS")
 			(uuid "c268ecaa-b0de-4d94-87df-dfb47266615f")
 		)
-		(fp_line
-			(start 1.85 -0.95)
-			(end 1.85 0.95)
+		(fp_rect
+			(start -1.68 -0.95)
+			(end 1.68 0.95)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
+			(fill no)
 			(layer "F.CrtYd")
-			(uuid "188ac2be-067a-44b6-b9e6-a8bb4de4085e")
+			(uuid "bbc2bd26-4da6-4742-bb7d-3e2229afcf09")
 		)
-		(fp_line
-			(start -1.85 -0.95)
-			(end 1.85 -0.95)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "8e9ca51b-7d06-41f1-b373-5067a6f46098")
-		)
-		(fp_line
-			(start 1.85 0.95)
-			(end -1.85 0.95)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "31a58674-2006-4ef2-8085-a932124ef9a9")
-		)
-		(fp_line
-			(start -1.85 0.95)
-			(end -1.85 -0.95)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "c5a85b5a-1f22-4d76-b0e1-5e38e5d339e8")
-		)
-		(fp_line
-			(start 1 -0.625)
+		(fp_rect
+			(start -1 -0.625)
 			(end 1 0.625)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
+			(fill no)
 			(layer "F.Fab")
-			(uuid "260cd222-c744-4060-bf07-d104f3e78275")
-		)
-		(fp_line
-			(start -1 -0.625)
-			(end 1 -0.625)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "a6e4b8b0-3fda-4fab-896e-a15b3cb257dc")
-		)
-		(fp_line
-			(start 1 0.625)
-			(end -1 0.625)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "9a5ef889-4270-4b3c-a4f7-ed940584edca")
-		)
-		(fp_line
-			(start -1 0.625)
-			(end -1 -0.625)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "7e2c6055-f1ac-4d63-9f4a-a251f772fad7")
+			(uuid "b8b28851-83e0-4b49-9d6c-196575a5d515")
 		)
 		(fp_text user "${REFERENCE}"
 			(at 0 0 90)
-			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "b6fd3834-89c5-4c11-8a24-d21648b8fadd")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.5 0.5)
+					(thickness 0.08)
 				)
 			)
 		)
 		(pad "1" smd roundrect
-			(at -1 0 90)
-			(size 1.2 1.4)
+			(at -0.9125 0 90)
+			(size 1.025 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.208333)
+			(roundrect_rratio 0.243902)
 			(net "Net-(U2-VSENSE)")
 			(pintype "passive")
 			(uuid "074ddeb6-6e73-4e30-8df2-6ad65469210f")
 		)
 		(pad "2" smd roundrect
-			(at 1 0 90)
-			(size 1.2 1.4)
+			(at 0.9125 0 90)
+			(size 1.025 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.208333)
+			(roundrect_rratio 0.243902)
 			(net "GND")
 			(pintype "passive")
 			(uuid "8ced2129-5ae9-422e-b756-6945ee1a2f57")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1152,7 +1220,7 @@
 				)
 			)
 		)
-		(property "Value" "MPQ6524GRE-AEC1-P"
+		(property "Value" "MPQ6524GRE-AEC1-Z"
 			(at 0 3.3 90)
 			(layer "F.Fab")
 			(uuid "4128e70b-363a-4216-95d3-b9fc0d810985")
@@ -1175,7 +1243,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Quad Half-Bridge Motor Driver with Serial Input Control"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -1187,7 +1255,98 @@
 				)
 			)
 		)
-		(property ki_fp_filters "QFN-4x4_MPQ6524-AEC1_MNP")
+		(property "InvenTree" "18"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "19909957-b589-4b7a-823e-169eccec500b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN_1" "MPQ6524GRE-AEC1-Z"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8746085c-4e67-452d-815d-8f99df6aeb67")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer_1" "Monolithic Power Systems Inc."
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "af05e1f1-a07a-4a2d-baf1-d9300bda1873")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Package" "QFN-24 4x4mm"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "85ba7efc-d804-43c0-9fed-a2cda54bd513")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.tail317ee5.ts.net/web/part/18/"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "28a0dcad-8bdd-4645-a0b3-77799f366119")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "SPN_1_1" "1589-MPQ6524GRE-AEC1-ZCT-ND"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a128afee-9ff6-44f7-bfd3-94ba62b9f705")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Supplier_1_1" "DigiKey"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bb541ceb-1954-42fc-8ccd-82d9710b9219")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.5x2.5mm")
 		(path "/318b9aa6-06da-4f72-be60-0e61637d63e7")
 		(sheetname "/")
 		(sheetfile "mpq6524.kicad_sch")
@@ -2469,9 +2628,10 @@
 		(descr "Tantalum Capacitor SMD Kemet-T (3528-12 Metric), IPC-7352 nominal, (Body size from: http://www.kemet.com/Lists/ProductCatalog/Attachments/253/KEM_TC101_STD.pdf)")
 		(tags "capacitor tantalum")
 		(property "Reference" "C3"
-			(at 3.2325 1.87 0)
+			(at 0.0425 1.96 0)
+			(unlocked yes)
 			(layer "F.SilkS")
-			(uuid "d3d5143e-3892-4fb0-b47b-795d79668d70")
+			(uuid "1716b8d2-0e35-4ba8-9604-032afee616d0")
 			(effects
 				(font
 					(size 0.5 0.5)
@@ -2483,7 +2643,7 @@
 		(property "Value" "4.7uF"
 			(at 0 2.35 0)
 			(layer "F.Fab")
-			(uuid "2e724c3e-37e0-42fb-9495-59dd16202998")
+			(uuid "4aa0c1df-2d16-4ff7-a6d9-c687563d8a44")
 			(effects
 				(font
 					(size 1 1)
@@ -2495,7 +2655,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "285c75db-592f-4afd-b46a-c6ea4e604167")
+			(uuid "34099fb7-3099-4bbc-8245-d29736bfa9c8")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2506,7 +2666,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "34899b55-a4b9-458a-bbf3-088d237c6b82")
+			(uuid "4bec8917-b990-44c7-8dd5-f5213f217da7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3102,7 +3262,7 @@
 				)
 			)
 		)
-		(property "Value" "0u01F"
+		(property "Value" "10nF"
 			(at 0 1.68 0)
 			(layer "F.Fab")
 			(uuid "ff656451-2607-4337-97ef-c8171f52bed3")
@@ -3125,7 +3285,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "10nF ±5% 50V Ceramic Capacitor X7R 0805"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3137,7 +3297,137 @@
 				)
 			)
 		)
-		(property ki_fp_filters "C_*")
+		(property "Dielectric" "X7R"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "575fa7ee-6cac-4bd3-b33f-c3aae9a34999")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "InvenTree" "192"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f27f9e5a-2345-4efa-90dc-79294597a383")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN_1" "CC0805JRX7R9BB103"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fa12e789-38c5-40e7-a9b8-98d263d02f12")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer_1" "YAGEO"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1b74a7dd-4a74-4c5a-b124-c45a4f7965d8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Package" "0805"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8d588839-104c-46ae-a4ef-9f6204c84f5e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.tail317ee5.ts.net/web/part/192/"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "45ebb319-7a0d-4427-8ea2-5f861dfa1359")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "SPN_1_1" "C58456"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5d17d57f-a040-4c36-98e6-645c048c365e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Supplier_1_1" "LCSC"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "60261b6b-e2cd-46e1-b133-f841de15d71b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Tolerance" "±5%"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b364708e-faa1-4ee4-8104-0bf1eeb5fd85")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Voltage Rating" "50 V"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5daec51d-e404-40d6-a69b-6288c91af263")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder")
 		(path "/c922939f-94d8-470b-8571-069bdba2c29d")
 		(sheetname "/")
 		(sheetfile "mpq6524.kicad_sch")
@@ -3470,14 +3760,14 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+	(footprint "Resistor_SMD:R_0805_2012Metric"
 		(layer "F.Cu")
 		(uuid "dcb412e4-5ed4-4f7c-a9fc-3d55ff8f5b7c")
 		(at 151.9 82.5)
-		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
-		(tags "resistor handsolder")
+		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
+		(tags "resistor")
 		(property "Reference" "R1"
-			(at 0.02 1.56 0)
+			(at 0.08 1.64 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "ffd5f639-d940-48b7-addd-0631c298d6ae")
@@ -3488,7 +3778,7 @@
 				)
 			)
 		)
-		(property "Value" "10K"
+		(property "Value" "10k"
 			(at 0 1.65 0)
 			(layer "F.Fab")
 			(uuid "ae7ed449-27b7-4e58-818c-594266452c79")
@@ -3507,11 +3797,10 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-					(thickness 0.15)
 				)
 			)
 		)
-		(property "Description" "Resistor, US symbol"
+		(property "Description" "10kΩ ±5% 125mW 0805 Thick Film Resistor"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3519,11 +3808,139 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "8eb5a434-c8e8-48a1-a329-d8b6ef8843d7")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property ki_fp_filters "R_*")
+		(property "InvenTree" "132"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6f87143a-07cc-49cf-82a6-24e726dafeff")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN_1" "RS-05K103JT"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f05eac95-e18c-4c05-93aa-f3630a38daad")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer_1" "FH"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4e227dd9-f4b7-4c71-b438-57dd91881c03")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Package" "0805"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eaece4af-8422-49e2-81ff-c081ef7adb6f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Part URL" "https://inventree.tail317ee5.ts.net/web/part/132/"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eead25ad-8676-4d09-b623-20ef08507fa6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "SPN_1_1" "C115295"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "72758c40-d776-436b-86e0-6de8375968fd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Supplier_1_1" "LCSC"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "176192b3-c045-478a-9a86-f5c6f3de67b6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Tolerance" "±5%"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c8f20e77-bb62-416d-96cd-a329641e86af")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Voltage Rating" "150 V"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4b310102-90f6-465a-a856-57713e701ed8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Resistor_SMD:R_0805_2012Metric")
 		(path "/4ad89259-caa2-47df-b7e9-339bf14f2c37")
 		(sheetname "/")
 		(sheetfile "mpq6524.kicad_sch")
@@ -3555,118 +3972,59 @@
 			(layer "F.SilkS")
 			(uuid "991e7669-cabd-46e0-8fb1-416ced4f87e2")
 		)
-		(fp_line
-			(start -1.85 -0.95)
-			(end 1.85 -0.95)
+		(fp_rect
+			(start -1.68 -0.95)
+			(end 1.68 0.95)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
+			(fill no)
 			(layer "F.CrtYd")
-			(uuid "9f8b7b29-580f-4d81-8d52-3715740a36bf")
+			(uuid "c9d84c43-c3f8-4aba-b994-8027349014a5")
 		)
-		(fp_line
-			(start -1.85 0.95)
-			(end -1.85 -0.95)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "98f89781-5af5-47cf-be10-0d33df98fa41")
-		)
-		(fp_line
-			(start 1.85 -0.95)
-			(end 1.85 0.95)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "06421142-1463-4408-90bd-dfe5ef414743")
-		)
-		(fp_line
-			(start 1.85 0.95)
-			(end -1.85 0.95)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "712fd1f7-9041-4a30-9f12-e3394045f0a4")
-		)
-		(fp_line
+		(fp_rect
 			(start -1 -0.625)
-			(end 1 -0.625)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "faee11c0-b8d6-4d17-aabb-7187c4ac76a2")
-		)
-		(fp_line
-			(start -1 0.625)
-			(end -1 -0.625)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "1bdac674-676d-4c19-ba30-21360ea91cec")
-		)
-		(fp_line
-			(start 1 -0.625)
 			(end 1 0.625)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
+			(fill no)
 			(layer "F.Fab")
-			(uuid "9c71f7ea-a74e-42b4-bb4f-ebd727e97c5d")
-		)
-		(fp_line
-			(start 1 0.625)
-			(end -1 0.625)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "F.Fab")
-			(uuid "d1fd1e9c-4357-4ab9-a906-d46e57596094")
+			(uuid "1c2ffdbc-a250-4bc4-90dc-2ceced1a195a")
 		)
 		(fp_text user "${REFERENCE}"
 			(at 0 0 0)
-			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "f8789175-0537-459c-9e4a-aac1b38ef844")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.5 0.5)
+					(thickness 0.08)
 				)
 			)
 		)
 		(pad "1" smd roundrect
-			(at -1 0)
-			(size 1.2 1.4)
+			(at -0.9125 0)
+			(size 1.025 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.208333)
+			(roundrect_rratio 0.243902)
 			(net "+3V3")
 			(pintype "passive")
 			(uuid "f997124c-85a3-4287-a90a-03e9289ea8c4")
 		)
 		(pad "2" smd roundrect
-			(at 1 0)
-			(size 1.2 1.4)
+			(at 0.9125 0)
+			(size 1.025 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.208333)
+			(roundrect_rratio 0.243902)
 			(net "Net-(U2-VSENSE)")
 			(pintype "passive")
 			(uuid "69647047-993a-4c83-a4f9-df98dd870484")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
