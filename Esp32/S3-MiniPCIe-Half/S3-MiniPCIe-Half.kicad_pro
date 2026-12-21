@@ -243,7 +243,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "A"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -736,16 +736,16 @@
       {
         "filename": "S3-MiniPCIe-Half.kicad_sch",
         "name": "S3-MiniPCIe-Half",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "7ce7fa51-ca80-5764-9dee-848b16b07587"
       }
     ],
-    "used_designators": "",
+    "used_designators": "#PWR1-15,C8-9,C14-21,L1-4,U1",
     "variants": []
   },
   "sheets": [
     [
-      "00000000-0000-0000-0000-000000000000",
-      "Root"
+      "7ce7fa51-ca80-5764-9dee-848b16b07587",
+      "S3-MiniPCIe-Half"
     ]
   ],
   "text_variables": {},
