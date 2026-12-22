@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.0,
-          "height": 1.0,
-          "width": 2.51
+          "drill": 1.0,
+          "height": 1.7,
+          "width": 1.7
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -150,7 +150,7 @@
         "min_connection": 0.0,
         "min_copper_edge_clearance": 0.5,
         "min_groove_width": 0.0,
-        "min_hole_clearance": 0.25,
+        "min_hole_clearance": 0.18,
         "min_hole_to_hole": 0.25,
         "min_microvia_diameter": 0.2,
         "min_microvia_drill": 0.1,
@@ -545,20 +545,36 @@
         "microvia_drill": 0.1,
         "name": "Bus",
         "pcb_color": "rgb(194, 194, 0)",
-        "priority": 0,
+        "priority": 1,
         "schematic_color": "rgb(0, 0, 255)",
         "track_width": 0.5,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "clearance": 0.2,
+        "name": "usb",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.2,
+        "tuning_profile": ""
       }
     ],
     "meta": {
       "version": 5
     },
     "net_colors": {},
-    "netclass_assignments": {},
+    "netclass_assignments": {
+      "/Jtag/D+": [
+        "usb"
+      ],
+      "/Jtag/D-": [
+        "usb"
+      ]
+    },
     "netclass_patterns": [
       {
         "netclass": "Bus",
@@ -718,7 +734,7 @@
         "uuid": "12b1338c-66b4-40fc-bcb6-22ba3c1b4efc"
       }
     ],
-    "used_designators": "#PWR39,J5",
+    "used_designators": "#PWR39,J5-11,Q2,U5",
     "variants": []
   },
   "sheets": [

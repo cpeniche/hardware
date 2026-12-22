@@ -5,9 +5,121 @@
 	(uuid "12b1338c-66b4-40fc-bcb6-22ba3c1b4efc")
 	(paper "A4")
 	(lib_symbols)
+	(junction
+		(at 147.32 72.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6e057740-a029-491c-b74a-5b1431e0ca6d")
+	)
+	(junction
+		(at 153.67 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a7c4b17f-672e-4646-8c63-f6efc0954487")
+	)
+	(wire
+		(pts
+			(xy 147.32 72.39) (xy 157.48 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "03680c77-14cf-49b8-8a77-e576e372b618")
+	)
+	(wire
+		(pts
+			(xy 144.78 77.47) (xy 157.48 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11333271-ffc2-447b-9856-5ad6a18e8e51")
+	)
+	(wire
+		(pts
+			(xy 144.78 101.6) (xy 153.67 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "65fdeb7f-4809-403d-bc5a-02ef155d85bb")
+	)
+	(wire
+		(pts
+			(xy 144.78 72.39) (xy 147.32 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a44e8e1-18d2-405f-9f8c-8fbe286bfcdf")
+	)
+	(wire
+		(pts
+			(xy 144.78 80.01) (xy 157.48 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8cf4d9d5-56d1-4369-b0d9-a86438bbb57d")
+	)
+	(wire
+		(pts
+			(xy 147.32 72.39) (xy 147.32 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1981b4d-68a6-4716-a423-4c3c16f5da56")
+	)
+	(wire
+		(pts
+			(xy 153.67 83.82) (xy 157.48 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bddd6055-576f-4a09-a6f9-df30d6907931")
+	)
+	(wire
+		(pts
+			(xy 144.78 97.79) (xy 147.32 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5fd3752-259f-4d7c-931a-c4dd4ff88cba")
+	)
+	(wire
+		(pts
+			(xy 153.67 101.6) (xy 153.67 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6d547bb-e475-4942-bd35-88842b20efbf")
+	)
+	(wire
+		(pts
+			(xy 144.78 83.82) (xy 153.67 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dded1e32-f90e-4116-a4da-e02c0bd2d866")
+	)
 	(sheet
-		(at 101.6 96.52)
-		(size 17.78 16.51)
+		(at 127 93.98)
+		(size 17.78 11.43)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -18,11 +130,11 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0)
+			(color 194 194 0 1)
 		)
 		(uuid "2310e3ec-9b81-42d8-a940-13ec79083f4a")
 		(property "Sheetname" "MiniPcieExHalf"
-			(at 101.6 95.8084 0)
+			(at 127 93.2684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -33,7 +145,7 @@
 			)
 		)
 		(property "Sheetfile" "MiniPcieExHalf.kicad_sch"
-			(at 101.6 113.6146 0)
+			(at 127 105.9946 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -41,6 +153,26 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "GND" input
+			(at 144.78 101.6 0)
+			(uuid "fe293e53-23ef-4dff-ab3c-514d1f569cc8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "+3V3" input
+			(at 144.78 97.79 0)
+			(uuid "fecf65d7-6a39-46f2-98e5-fd67700004af")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
@@ -52,7 +184,7 @@
 		)
 	)
 	(sheet
-		(at 168.91 62.23)
+		(at 157.48 69.85)
 		(size 17.78 15.24)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -64,11 +196,11 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0)
+			(color 221 133 0 1)
 		)
 		(uuid "a6f2494a-799a-42fc-83bb-1a352a63812f")
 		(property "Sheetname" "Jtag"
-			(at 168.91 61.5184 0)
+			(at 157.48 69.1384 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -79,7 +211,7 @@
 			)
 		)
 		(property "Sheetfile" "Jtag.kicad_sch"
-			(at 168.91 78.0546 0)
+			(at 157.48 85.6746 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -87,6 +219,46 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "GND" input
+			(at 157.48 83.82 180)
+			(uuid "863238d8-ff5d-4c79-b7bd-2e6172f18269")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+3V3" input
+			(at 157.48 72.39 180)
+			(uuid "9887de96-72c3-4576-984c-97f897d1b15c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "D+" bidirectional
+			(at 157.48 77.47 180)
+			(uuid "fdd944b0-331d-4f94-84e1-8704d69e1042")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "D-" bidirectional
+			(at 157.48 80.01 180)
+			(uuid "b11b85e5-7a16-414f-98e3-58a100c540d6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
@@ -98,7 +270,7 @@
 		)
 	)
 	(sheet
-		(at 101.6 62.23)
+		(at 127 69.85)
 		(size 17.78 15.24)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -110,11 +282,11 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0)
+			(color 194 194 0 1)
 		)
 		(uuid "b665729f-0b97-47d9-8790-47a0b59e4b2d")
 		(property "Sheetname" "Power"
-			(at 101.6 61.5184 0)
+			(at 127 69.1384 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -125,7 +297,7 @@
 			)
 		)
 		(property "Sheetfile" "Power3v3.kicad_sch"
-			(at 101.6 78.0546 0)
+			(at 127 85.6746 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -133,6 +305,46 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "+3V3" output
+			(at 144.78 72.39 0)
+			(uuid "8bff7a09-116e-4163-905a-a7fe7729e0c7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GND" output
+			(at 144.78 83.82 0)
+			(uuid "85ce0c5b-f382-4750-bb6f-f35dc5fdfb31")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "D+" bidirectional
+			(at 144.78 77.47 0)
+			(uuid "ab739e49-b38f-4bd2-8608-f134723611bc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "D-" bidirectional
+			(at 144.78 80.01 0)
+			(uuid "1cee0faa-881e-4097-bace-a3f3f6f24872")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances

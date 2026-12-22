@@ -3768,10 +3768,22 @@
 		(uuid "57d93736-4107-4f05-9183-29ae9181a8b5")
 	)
 	(junction
+		(at 213.36 77.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5e27318d-c570-45d0-a2ac-ab9377ddbe0f")
+	)
+	(junction
 		(at 132.08 110.49)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "66d52ae4-3bff-41c6-b998-fb6644a9fb60")
+	)
+	(junction
+		(at 209.55 99.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6b0dfbe4-9d6b-4781-b5ba-ea91525e5d27")
 	)
 	(junction
 		(at 163.83 77.47)
@@ -3784,12 +3796,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a8c30df0-6529-4a11-b5e3-2cb261a06063")
-	)
-	(junction
-		(at 135.89 77.47)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b0ec6596-91a9-4a98-9085-5f660de3483f")
 	)
 	(junction
 		(at 123.19 96.52)
@@ -3863,6 +3869,16 @@
 	)
 	(wire
 		(pts
+			(xy 217.17 80.01) (xy 213.36 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1994f9e5-137a-4545-a0e1-ada90298a0cd")
+	)
+	(wire
+		(pts
 			(xy 144.78 72.39) (xy 144.78 77.47)
 		)
 		(stroke
@@ -3913,6 +3929,16 @@
 	)
 	(wire
 		(pts
+			(xy 218.44 100.33) (xy 215.9 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c763fb1-2b20-45c3-b17e-54a93ccaebaa")
+	)
+	(wire
+		(pts
 			(xy 143.51 96.52) (xy 148.59 96.52)
 		)
 		(stroke
@@ -3923,13 +3949,13 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 63.5) (xy 135.89 77.47)
+			(xy 213.36 77.47) (xy 215.9 77.47)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4a8945fc-4f24-4a59-afcd-97f4dfaaa052")
+		(uuid "3cbe8a8c-7748-4add-8d32-00b0fa6cb9d9")
 	)
 	(wire
 		(pts
@@ -4063,6 +4089,16 @@
 	)
 	(wire
 		(pts
+			(xy 213.36 80.01) (xy 213.36 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "776a7431-4905-45da-8c3a-a39ade359c36")
+	)
+	(wire
+		(pts
 			(xy 123.19 91.44) (xy 123.19 92.71)
 		)
 		(stroke
@@ -4083,7 +4119,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 77.47) (xy 135.89 77.47)
+			(xy 123.19 77.47) (xy 144.78 77.47)
 		)
 		(stroke
 			(width 0)
@@ -4123,6 +4159,16 @@
 	)
 	(wire
 		(pts
+			(xy 215.9 99.06) (xy 209.55 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab4301a1-c4ad-46ac-a4f4-638a57655bb8")
+	)
+	(wire
+		(pts
 			(xy 129.54 91.44) (xy 135.89 91.44)
 		)
 		(stroke
@@ -4153,23 +4199,13 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 77.47) (xy 215.9 77.47)
+			(xy 209.55 77.47) (xy 213.36 77.47)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "bc59ca54-2626-4536-8c1b-680c35f1a16d")
-	)
-	(wire
-		(pts
-			(xy 135.89 77.47) (xy 144.78 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bf399078-223b-4670-bc36-28e98aef79e7")
 	)
 	(wire
 		(pts
@@ -4233,6 +4269,16 @@
 	)
 	(wire
 		(pts
+			(xy 215.9 100.33) (xy 215.9 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e93ebd4e-38e0-4ae1-9341-e6ace08cf277")
+	)
+	(wire
+		(pts
 			(xy 123.19 91.44) (xy 129.54 91.44)
 		)
 		(stroke
@@ -4261,7 +4307,7 @@
 		)
 		(uuid "fe577b37-c6e7-410d-afc5-753cf9996a1a")
 	)
-	(label "DP"
+	(label "D_P"
 		(at 128.27 96.52 180)
 		(effects
 			(font
@@ -4281,7 +4327,7 @@
 		)
 		(uuid "c6c8ae9d-1cc7-40d6-b5a8-15d68aa7247f")
 	)
-	(label "DM"
+	(label "D_N"
 		(at 128.27 91.44 180)
 		(effects
 			(font
@@ -4291,18 +4337,29 @@
 		)
 		(uuid "f387e37a-89b2-4677-9c17-3b6b1ec20978")
 	)
-	(hierarchical_label "Vbus"
+	(hierarchical_label "+3V3"
 		(shape output)
-		(at 135.89 63.5 0)
+		(at 217.17 80.01 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "5036db86-efa1-4db7-ad78-e4f76ed59aa2")
+		(uuid "18e5e31f-2f1f-4c1a-bb27-307155ee714e")
 	)
-	(hierarchical_label "DP"
+	(hierarchical_label "GND"
+		(shape output)
+		(at 218.44 100.33 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1a366bc2-04a8-41a0-b036-0248cbbe1676")
+	)
+	(hierarchical_label "D+"
 		(shape bidirectional)
 		(at 148.59 96.52 0)
 		(effects
@@ -4313,7 +4370,7 @@
 		)
 		(uuid "6de738f6-96b5-42c2-9ada-7ba86e20cc1a")
 	)
-	(hierarchical_label "DM"
+	(hierarchical_label "D-"
 		(shape bidirectional)
 		(at 148.59 91.44 0)
 		(effects
@@ -4323,6 +4380,76 @@
 			(justify left)
 		)
 		(uuid "b5e7e13d-0987-4135-b3c6-29c54c7e90da")
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape round)
+		(at 146.05 91.44 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "31d68baa-076f-45c6-9be0-5df6f61311a8")
+		(property "Netclass" "usb"
+			(at 146.7485 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at -36.83 1.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape round)
+		(at 146.05 96.52 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5e37dc25-f54c-4bd0-a3bf-3ef8ce459328")
+		(property "Netclass" "usb"
+			(at 146.7485 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at -36.83 6.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "InvenTree:RC0402JR-070RL")
@@ -4466,6 +4593,17 @@
 			)
 		)
 		(property "Supplier_1_1" "DigiKey"
+			(at 200.66 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 200.66 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -4633,6 +4771,17 @@
 			)
 		)
 		(property "Supplier_1_1" "DigiKey"
+			(at 139.7 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 139.7 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -5636,6 +5785,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 209.55 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "00b79f9f-4fa0-4274-9a64-0c3e961ef1b4")
 		)
@@ -5871,6 +6031,17 @@
 			)
 		)
 		(property "Supplier_1_1" "DigiKey"
+			(at 139.7 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 139.7 91.44 0)
 			(hide yes)
 			(show_name no)
