@@ -2019,8 +2019,8 @@
 		)
 		(symbol "93LC56BT-I_OT_1_1"
 			(rectangle
-				(start -5.08 5.08)
-				(end 5.08 -5.08)
+				(start -7.62 5.08)
+				(end 7.62 -5.08)
 				(stroke
 					(width 0)
 					(type solid)
@@ -2029,8 +2029,8 @@
 					(type background)
 				)
 			)
-			(pin unspecified line
-				(at -7.62 2.54 0)
+			(pin output line
+				(at 10.16 -2.54 180)
 				(length 2.54)
 				(name "DO"
 					(effects
@@ -2047,10 +2047,10 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -7.62 0 0)
+			(pin power_in line
+				(at 0 -7.62 90)
 				(length 2.54)
-				(name "VSS"
+				(name "GND"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2065,8 +2065,8 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at -7.62 -2.54 0)
+			(pin input line
+				(at 10.16 0 180)
 				(length 2.54)
 				(name "DI"
 					(effects
@@ -2083,8 +2083,8 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 7.62 -2.54 180)
+			(pin input line
+				(at 10.16 2.54 180)
 				(length 2.54)
 				(name "CLK"
 					(effects
@@ -2101,8 +2101,8 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 7.62 0 180)
+			(pin input line
+				(at -10.16 2.54 0)
 				(length 2.54)
 				(name "CS"
 					(effects
@@ -2119,8 +2119,8 @@
 					)
 				)
 			)
-			(pin unspecified line
-				(at 7.62 2.54 180)
+			(pin power_in line
+				(at 0 7.62 270)
 				(length 2.54)
 				(name "VCC"
 					(effects
